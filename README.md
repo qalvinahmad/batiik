@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Batik Handcraft icon"></p>
 <h1 align="center">Batik Handcraft</h1>
 <p align="center">Landing page for hand-drawn batik cloth, clothing and accessories.</p>
 
